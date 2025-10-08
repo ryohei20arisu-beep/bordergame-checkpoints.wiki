@@ -4,13 +4,11 @@
 
 He'd detached himself long ago—from the city, from his past as a medical student, and especially from the fleeting hope of players like Arisu. For Chishiya, the Borderlands was just a giant, flawed experiment in human logic.
 
-The game was a ♣ (Club), demanding teamwork. "The King of Clubs requires a consensus. The number of players remaining must match the exact square of the number of windows you can see from your current position. Failure to reach the precise population results in detonation."
+The game was a ♣ (Club), demanding teamwork. "The King of Clubs requires a consensus. The number of players remaining must match the exact square of the number of windows you can see from your current position. Failure to reach the precise population results in detonation"."Ivida onnum illa poda"
 
 Chishiya glanced around the small room. Three blacked-out windows. 3 
 2
  =9. There were only four players left, huddled by the door.
-
-Ivida onnum illada poda
 
 He smirked, pushing off the wall. "The flaw is obvious," he murmured, adjusting his white hoodie. "It's a ♣ game, not a ♡ (Heart). It requires a calculation, not a sacrifice."
 
