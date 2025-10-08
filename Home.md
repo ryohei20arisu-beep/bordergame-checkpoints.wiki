@@ -14,7 +14,9 @@ Ivida onnum illada poda
 
 He smirked, pushing off the wall. "The flaw is obvious," he murmured, adjusting his white hoodie. "It's a ♣ game, not a ♡ (Heart). It requires a calculation, not a sacrifice."
 
-He didn't explain. He never did. He just walked toward the players, his hands empty, his cool indifference more chilling than any gun. The real trick wasn't solving the puzzle; it was understanding which equation—survival or sacrifice—the players were willing to become the variable for. And Chishiya always preferred to watch the beautiful, explosive mess of the wrong answer.### 
+He didn't explain. He never did. He just walked toward the players, his hands empty, his cool indifference more chilling than any gun. The real trick wasn't solving the puzzle; it was understanding which equation—survival or sacrifice—the players were willing to become the variable for. And Chishiya always preferred to watch the beautiful, explosive mess of the wrong answer.
+
+Trust Everything except your eyes. 
 
 
 
